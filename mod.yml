@@ -1,0 +1,9 @@
+title: No-Item-PickUp-Sound
+originalAuthor: Fotia13
+description: Disable the item pick up Sounds Effect
+dependencies: 
+assets:
+- name: remastered/amusic/se000.dat/se000.win32.scd
+  method: copy
+  source:
+  - name: se000.win32.scd
